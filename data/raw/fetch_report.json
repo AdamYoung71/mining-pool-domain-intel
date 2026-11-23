@@ -2,7 +2,7 @@
   {
     "source_id": "f2pool_pool_info",
     "url": "https://f2pool.zendesk.com/hc/en-us/articles/360058887912-Mining-pools-info-payout-schemes-and-thresholds-at-f2pool",
-    "started_at": "2026-11-16T10:14:40.167333+00:00",
+    "started_at": "2026-11-23T11:16:12.400890+00:00",
     "ok": false,
     "status": null,
     "sha256": null,
@@ -14,7 +14,7 @@
   {
     "source_id": "f2pool_btc_guide",
     "url": "https://f2pool.zendesk.com/hc/en-us/articles/360058669631-BTC-mining-guide",
-    "started_at": "2026-11-16T10:14:42.311705+00:00",
+    "started_at": "2026-11-23T11:16:14.552745+00:00",
     "ok": false,
     "status": null,
     "sha256": null,
@@ -26,7 +26,7 @@
   {
     "source_id": "viabtc_pool_info",
     "url": "https://support.viabtc.com/hc/en-us/articles/14367481714191-Mining-Pools-Information",
-    "started_at": "2026-11-16T10:14:44.440898+00:00",
+    "started_at": "2026-11-23T11:16:17.007302+00:00",
     "ok": false,
     "status": null,
     "sha256": null,
@@ -38,7 +38,7 @@
   {
     "source_id": "viabtc_btc_guide",
     "url": "https://support.viabtc.com/hc/en-us/articles/7207401012879-BTC-Mining",
-    "started_at": "2026-11-16T10:14:46.667510+00:00",
+    "started_at": "2026-11-23T11:16:19.223742+00:00",
     "ok": false,
     "status": null,
     "sha256": null,
@@ -50,7 +50,7 @@
   {
     "source_id": "antpool_btc_bch",
     "url": "https://antpoolsupport-hc.zendesk.com/hc/en-us/articles/5984340865177-BTC-BCH-Mining-Tutorial",
-    "started_at": "2026-11-16T10:14:48.816358+00:00",
+    "started_at": "2026-11-23T11:16:21.381190+00:00",
     "ok": false,
     "status": null,
     "sha256": null,
@@ -62,7 +62,7 @@
   {
     "source_id": "antpool_etc",
     "url": "https://antpoolsupport-hc.zendesk.com/hc/en-us/articles/5984283054745-ETC-Mining-Instruction",
-    "started_at": "2026-11-16T10:14:50.959013+00:00",
+    "started_at": "2026-11-23T11:16:23.500084+00:00",
     "ok": false,
     "status": null,
     "sha256": null,
@@ -74,11 +74,11 @@
   {
     "source_id": "luxor_getting_started",
     "url": "https://docs.luxor.tech/mining/getting-started",
-    "started_at": "2026-11-16T10:14:53.069730+00:00",
+    "started_at": "2026-11-23T11:16:25.611125+00:00",
     "ok": true,
     "status": 200,
-    "sha256": "cc3265a94f235ac09d1c016e820361da6f765eb4ec26a54dba61fd75c7e3dfcd",
-    "bytes": 238306,
+    "sha256": "c1f0f9919edae4ce78e2823f33dd1521008f8eaded6453a34241b1a7e1608303",
+    "bytes": 242390,
     "records": 4,
     "used_cache": false,
     "error": null
@@ -86,11 +86,11 @@
   {
     "source_id": "2miners_erg_help",
     "url": "https://erg.2miners.com/help",
-    "started_at": "2026-11-16T10:14:54.541765+00:00",
+    "started_at": "2026-11-23T11:16:27.101587+00:00",
     "ok": true,
     "status": 200,
-    "sha256": "f0b3c15f76085da7a181853a93839967864cb407d215cc7de02ad28b0e0d8c0f",
-    "bytes": 62571,
+    "sha256": "4d53208705a0febc2cb70ee1642bbd0cc907d62597cb3eecd35553ae8ee55b58",
+    "bytes": 62164,
     "records": 6,
     "used_cache": false,
     "error": null
@@ -98,11 +98,11 @@
   {
     "source_id": "2miners_ethw_help",
     "url": "https://ethw.2miners.com/help",
-    "started_at": "2026-11-16T10:14:56.493689+00:00",
+    "started_at": "2026-11-23T11:16:29.018129+00:00",
     "ok": true,
     "status": 200,
-    "sha256": "861114b65444b72fc7485b7abda04b32d355fe2132f326256f74b0caaf0d327b",
-    "bytes": 65416,
+    "sha256": "015b5d1929caedcaab32b1aed3444c0847df562706851701b8e6241a1f43cbf7",
+    "bytes": 65451,
     "records": 6,
     "used_cache": false,
     "error": null
@@ -110,10 +110,10 @@
   {
     "source_id": "ravenminer_rvn_howto",
     "url": "https://www.ravenminer.com/ravencoin/howto",
-    "started_at": "2026-11-16T10:14:58.445454+00:00",
+    "started_at": "2026-11-23T11:16:30.913104+00:00",
     "ok": true,
     "status": 200,
-    "sha256": "9df256ea99785dc49969e421277b18234eb9a25c021f736aed75d2d9a7ac4858",
+    "sha256": "1d48bc00f026be7ca7674bc5391f6802c766b125be2805942bee04ed7dbe3730",
     "bytes": 61120,
     "records": 6,
     "used_cache": false,
@@ -122,11 +122,11 @@
   {
     "source_id": "minerstat_nicehash_help",
     "url": "https://minerstat.com/help/how-to-set-up-nicehash-mining",
-    "started_at": "2026-11-16T10:15:01.216936+00:00",
+    "started_at": "2026-11-23T11:16:33.046818+00:00",
     "ok": true,
     "status": 200,
-    "sha256": "1247fcd05bc5d7fb6185c21b14fa1bd756a5bd5b004d43c9153bc582ee7abea7",
-    "bytes": 247814,
+    "sha256": "d5ba766889e59cfdb8f429b558b356d0d2fe171104ce6d6ee888ece9f0f0ba33",
+    "bytes": 247919,
     "records": 0,
     "used_cache": false,
     "error": null
