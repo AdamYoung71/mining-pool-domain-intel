@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-23T11:16:35Z",
+  "generated_at": "2026-11-30T12:18:34Z",
   "run": {
     "conclusion": "success",
-    "started_at": "2026-11-23T11:06:51Z",
-    "ended_at": "2026-11-23T11:16:35Z",
-    "duration_seconds": 584,
-    "duration": "9分44秒",
+    "started_at": "2026-11-30T12:08:53Z",
+    "ended_at": "2026-11-30T12:18:34Z",
+    "duration_seconds": 581,
+    "duration": "9分41秒",
     "event": "schedule",
     "branch": "main",
-    "commit": "d208e08bcb7744fa3c266fefc5e402911820031c",
-    "run_id": "45162157782",
-    "run_url": "https://github.com/AdamYoung71/mining-pool-domain-intel/actions/runs/45162157782"
+    "commit": "97c4fcb1d55287e70f092b2eaf9a18e6d137cbc7",
+    "run_id": "46415783559",
+    "run_url": "https://github.com/AdamYoung71/mining-pool-domain-intel/actions/runs/46415783559"
   },
   "parameters": {
     "miningpoolstats_coins": "0",
@@ -28,12 +28,12 @@
       "new": 0
     },
     "endpoint_domains": {
-      "total": 105,
-      "new": 0
+      "total": 106,
+      "new": 1
     },
     "endpoint_records": {
-      "total": 130,
-      "new": 0
+      "total": 132,
+      "new": 2
     },
     "ip_endpoint_records": {
       "total": 0,
@@ -44,12 +44,12 @@
       "new": 0
     },
     "stable_records": {
-      "total": 2108,
-      "new": 0
+      "total": 2110,
+      "new": 2
     },
     "watchlist_records": {
-      "total": 466,
-      "new": 0
+      "total": 468,
+      "new": 2
     },
     "source_reports": {
       "total": 893,
@@ -70,6 +70,7 @@
       "backup.pool.zion.network",
       "btc-asia.f2pool.com",
       "btc-eu.f2pool.com",
+      "btc-tls.global.luxor.tech",
       "btc.2miners.com",
       "btc.f2pool.com",
       "btc.global.luxor.tech",
@@ -182,6 +183,8 @@
       "backup.pool.zion.network|4444|stratum+tcp|unknown",
       "btc-asia.f2pool.com|1314|stratum+tcp|btc",
       "btc-eu.f2pool.com|3333|stratum+tcp|btc",
+      "btc-tls.global.luxor.tech|443|stratum+ssl|btc",
+      "btc-tls.global.luxor.tech|443|stratum+tcp|btc",
       "btc.2miners.com|2020|stratum+tcp|btc",
       "btc.f2pool.com|1314|stratum+tcp|btc",
       "btc.global.luxor.tech|700|stratum+tcp|btc",
@@ -415,6 +418,8 @@
       "btc-ssl.powhashing.com|3333|stratum+tcp|btc",
       "btc-ssl.viabtc.io|551|stratum+ssl|btc",
       "btc-ssl.viabtc.io|551|stratum+tcp|btc",
+      "btc-tls.global.luxor.tech|443|stratum+ssl|btc",
+      "btc-tls.global.luxor.tech|443|stratum+tcp|btc",
       "btc-us.dogpool.work|1801|stratum+tcp|btc",
       "btc-us.dogpool.work|1802|stratum+ssl|btc",
       "btc-us.dogpool.work|1802|stratum+tcp|btc",
@@ -1089,6 +1094,8 @@
       "btc-ssl.powhashing.com|3333|stratum+tcp|btc",
       "btc-ssl.viabtc.io|551|stratum+ssl|btc",
       "btc-ssl.viabtc.io|551|stratum+tcp|btc",
+      "btc-tls.global.luxor.tech|443|stratum+ssl|btc",
+      "btc-tls.global.luxor.tech|443|stratum+tcp|btc",
       "btc-us.dogpool.work|1801|stratum+tcp|btc",
       "btc-us.dogpool.work|1802|stratum+ssl|btc",
       "btc-us.dogpool.work|1802|stratum+tcp|btc",

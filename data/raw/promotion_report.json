@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-23T11:16:34Z",
+  "generated_at": "2026-11-30T12:18:34Z",
   "seed_records": 2108,
   "input_records": {
-    "priority_sources": 22,
+    "priority_sources": 24,
     "official_site_crawl": 0,
     "github_code_search": 109,
     "ip_endpoint_candidates": 0
   },
-  "output_records": 2108,
-  "inserted": 0,
+  "output_records": 2110,
+  "inserted": 2,
   "updated": 22,
   "unchanged": 2086,
   "skipped": 0,
   "skipped_examples": [],
   "confidence_counts": {
-    "confirmed": 466,
+    "confirmed": 468,
     "candidate": 1642
   },
   "status_counts": {
-    "active": 466,
+    "active": 468,
     "unknown": 1642
   }
 }

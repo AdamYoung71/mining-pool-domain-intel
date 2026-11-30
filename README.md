@@ -10,19 +10,19 @@
 | 指标 | 上次结果 |
 | --- | --- |
 | 运行状态 | `success` |
-| 上次运行时间 | 2026-11-23 19:06:51 北京时间 |
-| 耗时 | 9分44秒 |
+| 上次运行时间 | 2026-11-30 20:08:53 北京时间 |
+| 耗时 | 9分41秒 |
 | 触发方式 | `schedule` |
 | 参数 | MiningPoolStats=0, directory_workers=4, 官网=0, 每站页面=4, 站点间隔=0.5s, 页面间隔=1.0s, site_workers=4, GitHub=false |
 | 官网域名 | 总数 0，新增 0 |
-| Stratum 域名/IP | 总数 105，新增 0 |
-| Stratum 记录 | 总数 130，新增 0 |
+| Stratum 域名/IP | 总数 106，新增 1 |
+| Stratum 记录 | 总数 132，新增 2 |
 | 裸 IP:port 候选 | 总数 0，新增 0 |
 | 区块链接入节点候选 | 总数 0，新增 0 |
-| 最终情报库 | 总数 2108，新增 0 |
-| 告警建议集 | 总数 466 |
+| 最终情报库 | 总数 2110，新增 2 |
+| 告警建议集 | 总数 468 |
 | 源抓取状态 | 成功 191，失败 702，使用缓存 0 |
-| 运行链接 | [GitHub Actions](https://github.com/AdamYoung71/mining-pool-domain-intel/actions/runs/45162157782) |
+| 运行链接 | [GitHub Actions](https://github.com/AdamYoung71/mining-pool-domain-intel/actions/runs/46415783559) |
 <!-- intel-status:end -->
 
 ## 快速开始
