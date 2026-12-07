@@ -5,8 +5,8 @@
     "ok": true,
     "used_cache": false,
     "status": 200,
-    "sha256": "4762ef23f873d9a9490f16cd413a96a3e548f01779cbd5ca36394f7a7cf1ebea",
-    "bytes": 130667,
+    "sha256": "58b675289a59b0f170466b5dd841c86c447f7d4c6e9286430eb4502e9da21720",
+    "bytes": 129562,
     "records": 0,
     "error": null
   },
@@ -16,9 +16,9 @@
     "ok": true,
     "used_cache": false,
     "status": 200,
-    "sha256": "233e9f6f8ffbc717f3ba14046ccc4211c2e93c3101fbeb097976f06d65af28b1",
-    "bytes": 65137,
-    "records": 696,
+    "sha256": "f747e2446006fbb39f3953aa03a0561f14d75ee9d050c1c6162617adca097768",
+    "bytes": 65226,
+    "records": 697,
     "error": null
   },
   {
@@ -3139,6 +3139,15 @@
     "source_id": "miningpoolstats_sitemap_data",
     "coin": "komodo",
     "url": "https://miningpoolstats.stream/komodo",
+    "ok": false,
+    "used_cache": false,
+    "records": 0,
+    "error": "No MiningPoolStats data file preload URL found."
+  },
+  {
+    "source_id": "miningpoolstats_sitemap_data",
+    "coin": "korsh",
+    "url": "https://miningpoolstats.stream/korsh",
     "ok": false,
     "used_cache": false,
     "records": 0,

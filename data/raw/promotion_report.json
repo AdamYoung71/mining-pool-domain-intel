@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T12:18:34Z",
-  "seed_records": 2108,
+  "generated_at": "2026-12-07T12:08:13Z",
+  "seed_records": 2110,
   "input_records": {
     "priority_sources": 24,
     "official_site_crawl": 0,
@@ -8,8 +8,8 @@
     "ip_endpoint_candidates": 0
   },
   "output_records": 2110,
-  "inserted": 2,
-  "updated": 22,
+  "inserted": 0,
+  "updated": 24,
   "unchanged": 2086,
   "skipped": 0,
   "skipped_examples": [],
